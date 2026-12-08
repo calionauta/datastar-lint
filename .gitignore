@@ -4,3 +4,6 @@ stelow.json
 
 # macOS
 .DS_Store
+!.engram/
+.engram/*
+!.engram/config.json
